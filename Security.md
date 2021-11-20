@@ -1,4 +1,5 @@
-**1. Password requirements:**  
+# Security
+## 1. Password requirements: 
 * 8 - 36 characters
 At least:
 * 1 capital letter
@@ -9,7 +10,7 @@ Password requirements are checked upon creation of a user.
 Function **PasswordFollowsGuidelines** accepts string with password as an argument,
 checks requirements and returns boolean true or false depending on whether requirements are met. 
 
-**2. Password encryption**
+## 2. Password encryption
 
 All passwords stored in the database are encrypted (hash + salt).
 
@@ -22,3 +23,10 @@ HMAC algorithm (RFC 2104) using the SHA-256 hash function (FIPS 180-4). <br/>
 PBKDF2 iterations set to 10000. The added computational work makes password cracking much more difficult, and is known as key stretching.
 
 Services/Cryptography/Hasher.cs
+
+## 3. Token-based authentication
+Token-based authentication is a protocol which allows users to verify their identity, and in return receive a unique access token. 
+
+Token used in project: JSON Web Token (JWT) <br/>
+
+JSON Web Tokens (JWTs) enable secure communication between two parties through an open industry standard, Request For Comments 7519 (RFC 7519). The data shared is verified by a digital signature using an algorithm and public and private key pairing, which ensures optimal security. Furthermore, if the data is sent via Hypertext Transfer Protocol (HTTP), then it is kept secure by encryption.

@@ -10,7 +10,14 @@ Password requirements are checked upon creation of a user.
 Function **PasswordFollowsGuidelines** accepts string with password as an argument,
 checks requirements and returns boolean true or false depending on whether requirements are met. 
 
-## 2. Password encryption
+## 2. Protection against brute force attacks
+
+User is allowed to make 5 failed login attempts without any constrictions. Each unsuccessful attempt after 5th failed login requires waiting for 15 minutes before user is able to make an additional attempt. Successful login resets number of failed attempts. 
+
+Unsuccessful attempts are documented in log system with a warning sign. 
+
+
+## 3. Password encryption
 
 All passwords stored in the database are encrypted (hash + salt).
 
@@ -24,9 +31,17 @@ PBKDF2 iterations set to 10000. The added computational work makes password crac
 
 Services/Cryptography/Hasher.cs
 
-## 3. Token-based authentication
+## 4. Token-based authentication
 Token-based authentication is a protocol which allows users to verify their identity, and in return receive a unique access token. 
 
 Token used in project: JSON Web Token (JWT) <br/>
 
 JSON Web Tokens (JWTs) enable secure communication between two parties through an open industry standard, Request For Comments 7519 (RFC 7519). The data shared is verified by a digital signature using an algorithm and public and private key pairing, which ensures optimal security. Furthermore, if the data is sent via Hypertext Transfer Protocol (HTTP), then it is kept secure by encryption.
+
+## 5. Authorized access to endpoints
+
+User is not authorized to make requests requiring administrator privileges. Attempts would result in failure, returning client error status code 401 - unauthorized.
+
+## 6. Protection of other users' data
+
+User endpoints prevent access to other users' data. User ID is verified. In case where request targets user with user ID other then user's that is currently logged in, it results in failure, error code 403 - forbidden is returned and attempt is documented in log system with a warning sign. 

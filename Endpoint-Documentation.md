@@ -37,6 +37,7 @@
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClasses.jpg)
 ### GetTrainingClassesAtDate
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClassesAtDate.jpg)
+
 ### GetTrainingClassesAtGym
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClassesAtGym.jpg)
 ### CreateTrainingClass

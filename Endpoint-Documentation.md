@@ -49,13 +49,24 @@
 ### Summary
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserEndpoints.jpg)
 ### CreateUser
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserCreateUser.jpg)
 ### Login
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserLogin.jpg)
 ### ChangePassword
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserChangePassword.jpg)
 ### CreateBooking
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserCreateBooking.jpg)
 ### GetUsersBookings
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserGetUsersBookings.jpg)
 ### GetUserBooking
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserGetUserBooking.jpg)
 ### DeleteUser
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserDeleteUser.jpg)
 ### DeleteBooking
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserDeleteBooking.jpg)
 ### UpdateUser
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserUpdateUser.jpg)
 ### UpdateBooking
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserUpdateBooking.jpg)
 ### ResetPassword
+![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserResetPassword.jpg)

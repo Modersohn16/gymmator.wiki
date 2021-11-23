@@ -1,6 +1,6 @@
 # Automated testing with Postman
 
-Postman allows you to reuse your test suites to create a CI/CD pipeline so you can test at every push. Postman instances can be integrated with Jenkins to create own CI/CD ( pipeline or add it to your existing pipeline as a build step.
+Postman allows you to reuse your test suites to create a CI/CD pipeline so you can test at every push. Postman instances can be integrated with Jenkins to create own CI/CD (Continuous Integration / Continuous Delivery) pipeline or add it to your existing pipeline as a build step.
 
 Tests are written in JavaScript.
 

@@ -20,7 +20,7 @@ Project involved developing a functional backend system for a chain of gym facil
 * Swashbuckle.AspNetCore.SwaggerGen
 * Swashbuckle.AspNetCore.SwaggerUI
 4. Generate testGymDB (database) by executing in Microsoft SQL Server Management Studio [CreateDBscript.sql](https://github.com/Modersohn16/gymmator/blob/main/CreateDBscript.sql) and then execute script [InitialData.sql](https://github.com/Modersohn16/gymmator/blob/main/InitialData.sql) to populate database with test data.
-
+5. Adjust connection strings in appsettings.Development.json project file to your needs.
 
 * [Security](https://github.com/Modersohn16/gymmator/wiki/Security)
 * [Database Architecture](https://github.com/Modersohn16/gymmator/wiki/Database-Architecture)

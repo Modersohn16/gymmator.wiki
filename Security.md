@@ -38,7 +38,7 @@ Token used in project: JSON Web Token (JWT) <br/>
 
 JSON Web Tokens (JWTs) enable secure communication between two parties through an open industry standard, Request For Comments 7519 (RFC 7519). The data shared is verified by a digital signature using an algorithm and public and private key pairing, which ensures optimal security. Furthermore, if the data is sent via Hypertext Transfer Protocol (HTTP), then it is kept secure by encryption.
 
-In order to authorize request a header with key "Authorization" and value "Bearer <token>" should be included. 
+In order to authorize request a header with key "Authorization" and value "Bearer [token]" should be included. 
 
 ## 5. Authorized access to endpoints
 

@@ -123,6 +123,7 @@ Authorization: only admin is authorized. <br/>
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassResponse.jpg)
 ### UpdateTrainingClass
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCUpdateTrainingClass.jpg)
 
 Example response: <br/>
@@ -131,6 +132,7 @@ Example response: <br/>
 ### Summary
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserEndpoints.jpg)
 ### CreateUser
+Authorization: no login required to access (anyone can access) <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserCreateUser.jpg)
 
 Example response: <br/>
@@ -140,6 +142,7 @@ Example response: <br/>
 
 Example response: <br/>
 ### ChangePassword
+Authorization: User/Admin authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserChangePassword.jpg)
 
 Response: <br/>
@@ -148,40 +151,48 @@ Response: <br/>
 "Incorrect old password" <br/>
 "Password changed successfully" <br/>
 ### CreateBooking
+Authorization: User/Admin authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserCreateBooking.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserCreateBookingResponse.jpg)
 ### GetUsersBookings
+Authorization: User/Admin authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserGetUsersBookings.jpg)
 
 Example response: <br/>
 ### GetUserBooking
+Authorization: User/Admin authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserGetUserBooking.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserGetUserBookingResponse.jpg)
 ### DeleteUser
+Authorization: User/Admin authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserDeleteUser.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserDeleteUserResponse.jpg)
 ### DeleteBooking
+Authorization: User/Admin authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserDeleteBooking.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserDeleteBookingResponse.jpg)
 ### UpdateUser
+Authorization: User/Admin authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserUpdateUser.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserUpdateUserResponse.jpg)
 ### UpdateBooking
+Authorization: User/Admin authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserUpdateBooking.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserUpdateBookingResponse.jpg)
 ### ResetPassword
+Authorization: no login required to access (anyone can access) <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserResetPassword.jpg)
 
 Response: <br/>

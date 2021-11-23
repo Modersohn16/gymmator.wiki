@@ -2,36 +2,47 @@
 ### Summary
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminEndpoints.jpg)
 ### CreateUser
+Authorization: only admin is authorized. <br/>
+
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminCreateUser.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserCreateUserResponse.jpg)
 ### GetUsersBookings
+Authorization: only admin is authorized. <br/>
+
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminGetUsersBookings.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserGetUsersBookingsResponse.jpg)
 ### CreateTrainer
+Authorization: only admin is authorized. <br/>
+
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminCreateTrainer.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCCreateTrainerResponse.jpg)
 ### DeleteUser
+Authorization: only admin is authorized. <br/>
+
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminDeleteUser.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserDeleteUserResponse.jpg)
 ### DeleteTrainer
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminDeleteTrainer.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCCreateTrainerResponse.jpg)
 ### UpdateTrainer
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminUpdateTrainer.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCCreateTrainerResponse.jpg)
 ### ChangeRole
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminChangeRole.jpg)
 
 Example response: <br/>
@@ -41,26 +52,31 @@ Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymEndpoints.jpg)
 
 ### CreateGym
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymCreateGym.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/GymCreateGymResponse.jpg)
 ### GetGyms
+Authorization: no login required to access (anyone can access) <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymGetGyms.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/GymGetGymsResponse.jpg)
 ### GetGym
+Authorization: no login required to access (anyone can access) <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymGetGym.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/GymGetGymResponse.jpg)
 ### DeleteGym
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymDeleteGym.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/GymCreateGymResponse.jpg)
 ### UpdateGym
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymUpdateGym.jpg)
 
 Example response: <br/>
@@ -71,31 +87,37 @@ Example response: <br/>
 
 
 ### GetTrainingClass
+Authorization: no login required to access (anyone can access) <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClass.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassResponse.jpg)
 ### GetTrainingClasses
+Authorization: no login required to access (anyone can access) <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClasses.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassesResponse.jpg)
 ### GetTrainingClassesAtDate
+Authorization: no login required to access (anyone can access) <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClassesAtDate.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassesAtDateResponse.jpg)
 ### GetTrainingClassesAtGym
+Authorization: no login required to access (anyone can access) <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClassesAtGym.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassesAtGymResponse.jpg)
 ### CreateTrainingClass
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCCreateTrainingClass.jpg)
 
 Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassResponse.jpg)
 ### DeleteTrainingClass
+Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCDeleteTrainingClass.jpg)
 
 Example response: <br/>

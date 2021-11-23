@@ -10,26 +10,32 @@ Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminGetUsersBookings.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserGetUsersBookingsResponse.jpg)
 ### CreateTrainer
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminCreateTrainer.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCCreateTrainerResponse.jpg)
 ### DeleteUser
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminDeleteUser.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserDeleteUserResponse.jpg)
 ### DeleteTrainer
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminDeleteTrainer.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCCreateTrainerResponse.jpg)
 ### UpdateTrainer
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminUpdateTrainer.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCCreateTrainerResponse.jpg)
 ### ChangeRole
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminChangeRole.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserLoginResponse.jpg)
 # Gym
 ### Summary
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymEndpoints.jpg)
@@ -38,6 +44,7 @@ Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymCreateGym.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/GymCreateGymResponse.jpg)
 ### GetGyms
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymGetGyms.jpg)
 
@@ -52,10 +59,12 @@ Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymDeleteGym.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/GymCreateGymResponse.jpg)
 ### UpdateGym
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymUpdateGym.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/GymCreateGymResponse.jpg)
 # TrainingClass
 ### Summary
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TrainingClassEndpoints.jpg)
@@ -80,7 +89,7 @@ Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClassesAtGym.jpg)
 
 Example response: <br/>
-![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassesAtDateResponse.jpg)
+![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassesAtGymResponse.jpg)
 ### CreateTrainingClass
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCCreateTrainingClass.jpg)
 
@@ -90,10 +99,12 @@ Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCDeleteTrainingClass.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassResponse.jpg)
 ### UpdateTrainingClass
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCUpdateTrainingClass.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassResponse.jpg)
 # User
 ### Summary
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserEndpoints.jpg)
@@ -123,6 +134,7 @@ Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserGetUserBooking.jpg)
 
 Example response: <br/>
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserGetUserBookingResponse.jpg)
 ### DeleteUser
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserDeleteUser.jpg)
 

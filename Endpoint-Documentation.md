@@ -47,7 +47,7 @@ Authorization: only admin is authorized. <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminChangeRole.jpg)
 
 Example response: <br/>
-![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/UserLoginResponse.jpg)
+![](https://github.com/Modersohn16/gymmator/blob/15339a86948ec2bf4d6fa88bdac8f02c965ebb12/Pictures%20for%20documentation/Endpoints_Swagger/Responses/AdminChangeRoleResponse.jpg)
 # Gym
 ### Summary
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/GymEndpoints.jpg)

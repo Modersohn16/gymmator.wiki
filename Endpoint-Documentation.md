@@ -89,7 +89,7 @@ Example response: <br/>
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCGetTrainingClassesAtGym.jpg)
 
 Example response: <br/>
-![](https://github.com/Modersohn16/gymmator/blob/4a8a07b0dcbb23296d46d4a6144b5a669d9446b6/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassesAtGymResponse.jpg)
+![](https://github.com/Modersohn16/gymmator/blob/cfd1913e706c383911874fbf48fca2617da0572a/Pictures%20for%20documentation/Endpoints_Swagger/Responses/TCGetTrainingClassesAtGymResponse.jpg)
 ### CreateTrainingClass
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/TCCreateTrainingClass.jpg)
 

@@ -3,6 +3,7 @@
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminEndpoints.jpg)
 ### CreateUser
 Authorization: only admin is authorized. <br/>
+In order to authorize request a header with key "Authorization" and value "Bearer <token>" should be included. <br/>
 
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/AdminCreateUser.jpg)
 

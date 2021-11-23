@@ -120,7 +120,11 @@ Example response: <br/>
 ### ChangePassword
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserChangePassword.jpg)
 
-Example response: <br/>
+response: <br/>
+"Old password and new password are same" <br/>
+"Failed to change password" <br/>
+"Incorrect old password" <br/>
+"Password changed successfully" <br/>
 ### CreateBooking
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserCreateBooking.jpg)
 
@@ -158,4 +162,7 @@ Example response: <br/>
 ### ResetPassword
 ![](https://github.com/Modersohn16/gymmator/blob/08b0bd0ca57fa09ce859ceadaaef34b247b3a37c/Pictures%20for%20documentation/Endpoints_Swagger/UserResetPassword.jpg)
 
-Example response: <br/>
+response: <br/>
+"Password reset" <br/>
+"Incorrect username/email" <br/>
+
